@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lesson feedback · 30 November 2026</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#1d2433;font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+header{background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:1px solid #e3e8f4;border-radius:22px;padding:26px 24px}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5b6b8c;font-weight:600}
+h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:18px 0 6px}
+.lead{font-size:17px;color:#344055;margin:0}
+.card{background:#fff;border:1px solid #e6e9f1;border-radius:18px;padding:22px;margin-top:16px;box-shadow:0 1px 2px rgba(20,30,60,.04)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:24px}}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:#eef2fb;color:#3b4d78}
+.muted{color:#6a7590;font-size:14px}
+/* level scale */
+.scale{position:relative;margin:34px 6px 8px;height:14px;border-radius:99px;background:linear-gradient(90deg,#ffe3d6,#fff1c7 35%,#dff3e4 70%,#d9ecff)}
+.scale .fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#ff9a6b,#f5c04a,#4cbf7a);opacity:.9;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.ticks{display:flex;justify-content:space-between;margin:8px 0 0;font-size:12px;color:#6a7590;font-weight:600}
+.pin{position:absolute;top:-30px;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
+.pin.now{color:#1d2433}.pin.now:after{content:"";display:block;width:3px;height:22px;background:#1d2433;margin:2px auto 0;border-radius:2px}
+.pin.goal{color:#7a3fd1}.pin.goal:after{content:"";display:block;width:0;height:22px;border-left:3px dashed #7a3fd1;margin:2px auto 0}
+.pin.old{color:#9aa4bb;font-weight:600}.pin.old:after{content:"";display:block;width:2px;height:22px;background:#c5cbe0;margin:2px auto 0}
+.sk{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
+.bar{height:9px;border-radius:99px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;transition:width 1.2s}
+/* speed */
+.big{font-size:44px;font-weight:800;line-height:1}.big small{font-size:15px;font-weight:600;color:#6a7590;margin-left:4px}
+.zone{position:relative;height:12px;border-radius:99px;margin:16px 0 6px;background:linear-gradient(90deg,#ffe3d6 0 33.3%,#fff1c7 33.3% 55.5%,#dff3e4 55.5% 77.7%,#d9ecff 77.7%)}.zone b.raw{background:none;border-left:3px dashed #1d2433;width:0}
+.zone b{position:absolute;top:-6px;width:4px;height:24px;background:#1d2433;border-radius:2px;transform:translateX(-50%);transition:left 1.2s}
+.zl{position:relative;height:16px;font-size:11px;color:#6a7590}.zl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.leg{font-size:12px;color:#6a7590;margin-top:6px}
+.hist{display:flex;align-items:flex-end;gap:8px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
+.hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
+.hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
+.hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
+.stat{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.stat div{flex:1 1 140px;background:#f7f9fd;border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
+ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
+.ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin-top:6px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#6a7590;padding:8px 10px;border-bottom:1px solid #e6e9f1}
+td{padding:10px;border-bottom:1px solid #f0f2f7;vertical-align:top}
+td.bad{color:#b3261e;background:#fff5f4}td.good{color:#1e7a45;background:#f2fbf5}td.p{font-weight:600;width:24%}
+.tbl{overflow-x:auto}
+details{border:1px solid #e6e9f1;border-radius:14px;padding:4px 16px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font-weight:700;padding:10px 0;list-style:none;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:#4a78e0;font-size:20px;line-height:1}details[open] summary:after{content:"–"}
+.ua{color:#6a7590;font-size:13px}
+.tip{background:#f4f0ff;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+pre.pr{white-space:pre-wrap;background:#f7f9fd;border:1px solid #e6e9f1;border-radius:12px;padding:14px;font:14px/1.55 inherit;font-family:inherit;margin:10px 0}.cp{border:0;background:#4a78e0;color:#fff;font-weight:700;border-radius:10px;padding:11px 16px;min-height:44px;cursor:pointer}.cp+a{margin-left:12px;color:#4a78e0;font-weight:600}
+nav.top{display:flex;justify-content:space-between;margin:0 0 12px}nav.top a{color:#4a78e0;font-weight:700;text-decoration:none;padding:10px 4px;min-height:44px}
+footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
+</style></head><body><div class="wrap">
+<nav class="top"><a href="../index.html">← My page</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · 30 November 2026</div><h1>to do or doing? · play, do, go</h1><p class="lead">A short but very full lesson. You asked many smart questions (<i>let's</i> vs <i>let me</i>, why <i>What happened?</i> has no <i>did</i>) and you remembered the Present Perfect for experience yourself. Your main focus now: past tense in stories and the right form after the first verb.</p></header>
+
+<div class="card"><h2>Where you are now</h2>
+<div class="scale"><div class="fill" data-w="18.3" style="width:0"></div>
+<div class="pin now" style="left:18.3%">You · A2+</div><div class="pin goal" style="left:33.3%">Goal · B1 (next level)</div></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
+<h3>By skill</h3><div class="sk"><span>Speaking with people</span><div class="bar"><i data-w="16.7" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Vocabulary</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Grammar accuracy</span><div class="bar"><i data-w="10.0" style="width:0;background:#ff9a6b"></i></div><b>A2</b></div><div class="sk"><span>Fluency</span><div class="bar"><i data-w="16.7" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Understanding</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div>
+<p class="muted">AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Your vocabulary and understanding are already B1; grammar in speaking is catching up. The grey marks will show your earlier lessons, so you can see the line move.</p></div>
+
+<div class="card"><h2>Your speaking speed</h2>
+<div class="grid"><div><div class="big">69<small>words / min</small></div>
+<div class="zone"><b style="left:38.3%"></b><b class="raw" style="left:38.3%"></b></div><div class="zl"><span style="left:16%">&lt; 60 slow</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ fluent</span></div><div class="leg">▌ your real pace without uh (≈69) · ┆ total with uh (69)</div>
+<div class="stat"><div><b>—</b><span>uh / um per 100 words · goal &lt; 8</span></div><div><b>≈69</b><span>words / min without uh</span></div><div><b>29%</b><span>of the lesson you spoke · goal 60%</span></div></div></div>
+<div><div class="muted">Speed by lesson</div><div class="hist"><div class="cur" style="height:49%"><em>69</em><span>30.11</span></div></div><p class="muted" style="margin-top:26px">First measurement, from about 170 English words. A new bar appears after every lesson.</p></div></div>
+<div class="tip"><b>Your speed is A2+ → B1 (60–100 words a minute).</b> You speak more when you are not afraid of mistakes. Finish the sentence in English, even with a mistake, and switch to Ukrainian only for a word you don't know: <i>How do you say…?</i></div></div>
+
+<div class="grid"><div class="card"><h2>Better since last time</h2><ul class="ok"><li>You remembered yourself: experience = <b>have / has + 3rd form</b>.</li><li>You corrected <i>she have</i> → <i>she has</i> with one hint.</li><li>You used new words from last time: <i>my youngest daughter</i>, <i>together</i>.</li><li>You told a full story about your weekend in English: Cascais, the New Year tree, the café, the ice rink.</li></ul></div>
+<div class="card"><h2>What you do well</h2><ul class="ok"><li><b>You ask exact questions:</b> <i>let's</i> vs <i>let me</i>, <i>suggestion</i> vs <i>offer</i>, why <i>What happened?</i> has no <i>did</i>.</li><li><b>You test the rule yourself:</b> <i>I'm going to go dancing</i> — is it OK? Yes, it is.</li><li><b>You collect rules on paper:</b> a printed grammar folder is a great habit.</li><li><b>Your passive vocabulary is strong:</b> <i>staff, report, confidential, intention</i>.</li></ul></div></div>
+
+<div class="card"><h2>What we did</h2><ol><li><b>Small talk:</b> your weekend in Cascais, a busy day at work, people who got made redundant.</li><li><b>play / do / go:</b> how to say «займаюся», «граю», «ходжу на…».</li><li><b>Advice and ideas:</b> <i>should, you'd better, why don't you…?, let's, let me</i>; <i>suggestion</i> vs <i>offer</i>.</li><li><b>Gerund or infinitive:</b> pink verbs + <i>-ing</i>, blue verbs + <i>to</i>, modals and <i>make / let / help</i> without <i>to</i>.</li><li><b>Questions without <i>did</i>:</b> <i>Who called you?</i> vs <i>Who did you call?</i></li></ol></div>
+
+<div class="card"><h2>What to work on</h2><p class="muted">Patterns that came up several times, not single slips.</p>
+<div class="tbl"><table><tr><th>Pattern</th><th>You said</th><th>Better</th></tr><tr><td class="p">1. Past tense in stories <br><span class="ua">найважливіше</span></td><td class="bad">My spend, I went to Cascais. · We take a lot of photos.</td><td class="good">I <b>spent</b> the weekend in Cascais. · We <b>took</b> a lot of photos.</td></tr><tr><td class="p">2. Experience: have / has + 3rd form</td><td class="bad">She haven't any time go to ice skating.</td><td class="good">She <b>has never gone</b> ice skating.</td></tr><tr><td class="p">3. Wanted in the past</td><td class="bad">My daughter would like to ski on the ice rink.</td><td class="good">My daughter <b>wanted to go ice skating</b>.</td></tr><tr><td class="p">4. Form after the first verb</td><td class="bad">I am able dance. · Let's you read this book.</td><td class="good">I'm able <b>to dance</b>. · <b>Why don't you</b> read this book?</td></tr><tr><td class="p">5. Word choice</td><td class="bad">very hardly · co-workers (of a company) · kept waiting a lot of time</td><td class="good">a very <b>hard</b> day · <b>staff / employees</b> · we <b>couldn't wait</b> so long</td></tr><tr><td class="p">6. Articles</td><td class="bad">I have suggestion to walk.</td><td class="good">I have <b>a</b> suggestion: let's <b>go for a walk</b>.</td></tr></table></div>
+<div class="tip">When you tell a story about yesterday or the weekend, check every verb: is it in the past? <i>went, took, spent, wanted, couldn't</i>.</div></div>
+
+<div class="card"><h2>Rules card</h2><p class="muted">Open a rule when you do homework.</p><details><summary>1. to do or doing?</summary><ul><li><b style='color:#d63b7f'>Pink + -ing</b> (emotions, start / finish): <i>like, love, enjoy, hate, can't stand, feel like, miss, imagine, start, finish, stop, avoid</i>.</li><li><b style='color:#2f63d6'>Blue + to</b> (plans, decisions): <i>want, would like, plan, decide, offer, agree, refuse, manage, be able, hope, pretend, intend</i>.</li><li><b>No to:</b> <i>can, should, will, must</i> + <i>make / let / help</i>: <i>I made my son clean his room.</i></li><li><b>like + -ing</b>, but <b>would like + to</b>: <i>I like travelling. I'd like to travel to Japan.</i></li><li>After a preposition, always <b>-ing</b>: <i>good at dancing, interested in learning.</i></li></ul></details><details><summary>2. play / do / go</summary><ul><li><b>play</b> + game: <i>play tennis, play football, play chess</i>.</li><li><b>do</b> + activity: <i>do yoga, do karate, do pilates, do boxing</i>.</li><li><b>go</b> + -ing: <i>go swimming, go cycling, go hiking, go ice skating, go dancing</i>.</li><li>Dance: <i>I dance. / I go dancing. / I take dance classes.</i></li></ul></details><details><summary>3. Advice and ideas</summary><ul><li><b>You should…</b> <span class="ua">варто, звичайна порада</span></li><li><b>You'd better…</b> = you had better <span class="ua">порада з тиском</span>: <i>You'd better brush your teeth!</i></li><li><b>Why don't you…?</b> <span class="ua">м'яка пропозиція</span>: <i>Why don't you read this book?</i></li><li><b>Let's…</b> = давайте (ми разом): <i>Let's get started.</i></li><li><b>Let me…</b> = дозвольте мені: <i>Let me introduce myself.</i> (never <i>let's me</i>)</li><li><b>suggestion</b> = ідея, можна обговорити; <b>offer</b> = конкретна пропозиція: <i>a job offer, I offer my help</i>.</li></ul></details><details><summary>4. Experience: Present Perfect</summary><ul><li><b>have / has + 3rd form</b>: <i>She has never gone ice skating. I have been to Lisbon.</i></li><li>go – went – <b>gone</b>.</li></ul></details><details><summary>5. Questions without did</summary><ul><li>When <b>who / what</b> is the subject, no <i>did</i>: <i>Who called you? What happened?</i></li><li>When <b>you</b> is the subject, use <i>did</i>: <i>Who did you call?</i></li></ul></details><details><summary>6. Useful phrases</summary><ul><li><b>get made redundant</b> = скоротили: <i>Three people I know got made redundant today.</i></li><li><b>get fired</b> = звільнили (за щось погане): <i>He got fired for stealing a printer.</i></li><li><b>staff</b> (uncountable) = персонал: <i>all their staff</i></li><li><b>a very hard day</b> (not <i>hardly</i>)</li><li><b>ice rink</b> = ковзанка</li><li><b>I can't help laughing</b> = не можу не сміятися</li><li><b>I feel like eating ice cream</b> = хочеться</li><li><b>Did you happen to see my phone?</b> = ти випадково не бачила?</li><li><b>be able to</b> = могти: <i>I'm able to dance.</i></li></ul></details></div>
+
+<div class="card"><h2>Materials</h2><ul><li>📄 <a href='../files/Larysa_Gerund-Infinitive_play-do-go.pdf'>PDF to print: to do or doing? + play / do / go</a></li><li>🔥 <a href='../lessons/gerund-infinitive.html'>Practice: Gerund vs Infinitive — Reddit Drama</a></li><li>📐 <a href='https://villevian.github.io/bp-a2plus/grammar/gerund-infinitive.html'>Grammar: to do or doing? (with search)</a></li><li>📄 <a href='../files/Larysa_1.3_Small_talk.pdf'>PDF: 1.3 Small talk — notes and homework</a></li></ul></div><div class="card"><h2>Word card prompt for ChatGPT</h2><p style='margin:0'>When you meet a new word, ask ChatGPT or Claude for a full word card. Copy the prompt and replace <b>[WORD]</b> with your word.</p><pre class='pr'>Створи для мене навчальну картку англійського слова. Мій рівень англійської — A2+/B1. Пояснення пиши українською, приклади — англійською.
+
+Структура:
+1. Слово, частина мови і транскрипція (тільки міжнародна фонетична транскрипція IPA, не українськими літерами). Познач наголос.
+2. Переклад українською і нюанси перекладу: різні значення залежно від контексту. Для іменника: злічуване чи незлічуване.
+3. Колокації: 5–7 найуживаніших словосполучень із перекладом.
+4. Прийменники, з якими вживається слово, і що йде після них (наприклад, responsible for + -ing).
+5. Для дієслова: що йде після нього — to do, doing чи дієслово без to.
+6. Сім&#x27;я слова: інші частини мови, префікси й суфікси (наприклад, responsible – irresponsible – responsibly – responsibility).
+7. 3 приклади речень із перекладом: робота, подорожі, small talk.
+
+Слово: [WORD]</pre><button class='cp' onclick='cpy(this)'>Copy prompt</button></div><div class="card"><h2>Next lesson</h2><p style="margin:0"><b>Thursday, 3 December.</b> Before the lesson: do the Reddit Drama practice and the 1.3 Small talk videos (Before class). In class we talk about your hobbies and plans with <i>play / do / go</i> and pink and blue verbs.</p></div>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+</div><script>function cpy(b){const t=b.parentElement.querySelector('pre').innerText;navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)})}requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script></body></html>
