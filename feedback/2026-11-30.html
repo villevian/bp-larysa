@@ -30,7 +30,7 @@ h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 
 .hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
 .hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
 .hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
-.stat{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.stat div{flex:1 1 140px;background:#f7f9fd;border-radius:12px;padding:10px 12px}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}.stat div{min-width:0;background:#f7f9fd;border-radius:12px;padding:10px 12px}
 .stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
 ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
 .ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
@@ -56,7 +56,7 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 <div class="card"><h2>Where you are now</h2>
 <div class="scale"><div class="fill" data-w="18.3" style="width:0"></div>
 <div class="pin now" style="left:18.3%">You · A2+</div><div class="pin goal" style="left:33.3%">Goal · B1 (next level)</div></div>
-<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div><div class="path">Now 30.11 <b>A2+</b></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
 <h3>By skill</h3><div class="sk"><span>Speaking with people</span><div class="bar"><i data-w="16.7" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Vocabulary</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Grammar accuracy</span><div class="bar"><i data-w="10.0" style="width:0;background:#ff9a6b"></i></div><b>A2</b></div><div class="sk"><span>Fluency</span><div class="bar"><i data-w="16.7" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Understanding</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div>
 <p class="muted">AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Your vocabulary and understanding are already B1; grammar in speaking is catching up. The grey marks will show your earlier lessons, so you can see the line move.</p></div>
 
@@ -64,7 +64,7 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 <div class="grid"><div><div class="big">69<small>words / min</small></div>
 <div class="zone"><b style="left:38.3%"></b><b class="raw" style="left:38.3%"></b></div><div class="zl"><span style="left:16%">&lt; 60 slow</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ fluent</span></div><div class="leg">▌ your real pace without uh (≈69) · ┆ total with uh (69)</div>
 <div class="stat"><div><b>—</b><span>uh / um per 100 words · goal &lt; 8</span></div><div><b>≈69</b><span>words / min without uh</span></div><div><b>29%</b><span>of the lesson you spoke · goal 60%</span></div></div></div>
-<div><div class="muted">Speed by lesson</div><div class="hist"><div class="cur" style="height:49%"><em>69</em><span>30.11</span></div></div><p class="muted" style="margin-top:26px">First measurement, from about 170 English words. A new bar appears after every lesson.</p></div></div>
+<div><div class="muted">Your speaking speed progress</div><div class="hist"><div class="cur" style="height:49%"><em>69</em><span>30.11</span></div></div><div style="height:22px"></div></div></div>
 <div class="tip"><b>Your speed is A2+ → B1 (60–100 words a minute).</b> You speak more when you are not afraid of mistakes. Finish the sentence in English, even with a mistake, and switch to Ukrainian only for a word you don't know: <i>How do you say…?</i></div></div>
 
 <div class="grid"><div class="card"><h2>Better since last time</h2><ul class="ok"><li>You remembered yourself: experience = <b>have / has + 3rd form</b>.</li><li>You corrected <i>she have</i> → <i>she has</i> with one hint.</li><li>You used new words from last time: <i>my youngest daughter</i>, <i>together</i>.</li><li>You told a full story about your weekend in English: Cascais, the New Year tree, the café, the ice rink.</li></ul></div>
@@ -97,7 +97,7 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 <div class="card"><h2>Де ви зараз</h2>
 <div class="scale"><div class="fill" data-w="18.3" style="width:0"></div>
 <div class="pin now" style="left:18.3%">Ви · A2+</div><div class="pin goal" style="left:33.3%">Мета · B1 (наступний рівень)</div></div>
-<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div><div class="path">Now 30.11 <b>A2+</b></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
 <h3>За навичками</h3><div class="sk"><span>Розмова з людьми</span><div class="bar"><i data-w="16.7" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Словниковий запас</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Граматика</span><div class="bar"><i data-w="10.0" style="width:0;background:#ff9a6b"></i></div><b>A2</b></div><div class="sk"><span>Плавність</span><div class="bar"><i data-w="16.7" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Розуміння</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div>
 <p class="muted">Оцінка ШІ за записом уроку (за дескрипторами CEFR), перевірена вчителем. Словник і розуміння у вас уже на рівні B1, граматика в мовленні наздоганяє. Сірі позначки покажуть попередні уроки, щоб було видно, як рухається лінія.</p></div>
 
@@ -105,7 +105,7 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 <div class="grid"><div><div class="big">69<small>слів / хв</small></div>
 <div class="zone"><b style="left:38.3%"></b><b class="raw" style="left:38.3%"></b></div><div class="zl"><span style="left:16%">&lt; 60 повільно</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ вільно</span></div><div class="leg">▌ реальний темп без «е-е» (≈69) · ┆ загалом з «е-е» (69)</div>
 <div class="stat"><div><b>—</b><span>«е-е» на 100 слів · мета &lt; 8</span></div><div><b>≈69</b><span>слів / хв без «е-е»</span></div><div><b>29%</b><span>уроку говорили ви · мета 60%</span></div></div></div>
-<div><div class="muted">Темп по уроках</div><div class="hist"><div class="cur" style="height:49%"><em>69</em><span>30.11</span></div></div><p class="muted" style="margin-top:26px">Перший вимір, приблизно за 170 англійськими словами. Після кожного уроку з'являтиметься новий стовпчик.</p></div></div>
+<div><div class="muted">Ваш прогрес у темпі мовлення</div><div class="hist"><div class="cur" style="height:49%"><em>69</em><span>30.11</span></div></div><div style="height:22px"></div></div></div>
 <div class="tip"><b>Ваш темп — A2+ → B1 (60–100 слів на хвилину).</b> Ви говорите більше, коли не боїтеся помилок. Договорюйте речення англійською, навіть із помилкою, а українською питайте лише слово, якого не знаєте: <i>How do you say…?</i></div></div>
 
 <div class="grid"><div class="card"><h2>Краще, ніж минулого разу</h2><ul class="ok"><li>Ви самі згадали: досвід = <b>have / has + 3-тя форма</b>.</li><li>Виправили <i>she have</i> → <i>she has</i> з однією підказкою.</li><li>Використали слова з минулого уроку: <i>my youngest daughter</i>, <i>together</i>.</li><li>Розповіли цілу історію про вихідні англійською: Кашкайш, ялинка, кафе, ковзанка.</li></ul></div>
